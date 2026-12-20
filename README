@@ -1,0 +1,39 @@
+# Turnos de pacientes de una clínica
+
+Práctica de Estructura de Datos, Unidad I (Tipos de datos). Aplicación de consola en C# para registrar y consultar los turnos de una semana (lunes a viernes, 8 horarios por día).
+
+## Requisitos
+
+- SDK de .NET 10 (https://dotnet.microsoft.com/download)
+
+## Cómo ejecutar
+
+```
+git clone URL-DE-ESTE-REPOSITORIO
+cd NOMBRE-DEL-REPOSITORIO
+dotnet run --project src
+```
+
+## Opciones del menú
+
+1. Registrar turno
+2. Visualizar turnos
+3. Consultar por cédula
+4. Reporte de disponibilidad por día y horario
+5. Salir
+
+Los datos se guardan en memoria, así que se pierden al cerrar el programa. Use datos ficticios.
+
+## Archivos
+
+| Archivo | Contenido |
+|---|---|
+| `src/Paciente.cs` | Clase con los datos del paciente |
+| `src/Turno.cs` | Estructura que representa un turno |
+| `src/Agenda.cs` | Vector de turnos y matriz de disponibilidad |
+| `src/Validador.cs` | Validación de cédula, nombres y valor |
+| `src/Program.cs` | Menú y entrada de datos |
+
+## Uso de inteligencia artificial
+
+El código se desarrolló con ayuda de Claude (Anthropic). El detalle está en el informe.
